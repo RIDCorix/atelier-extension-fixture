@@ -1,2 +1,5 @@
-## 1.0.0
-- First version.
+# Changelog
+
+## 1.1.0
+
+Public Git lifecycle acceptance fixture.

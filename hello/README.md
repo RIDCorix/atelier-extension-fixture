@@ -1,3 +1,3 @@
-# Hello fixture
+# Public extension acceptance fixture
 
-A data-only test extension for Atelier's extension sources. It runs no code and carries no agent instructions.
+Version 1.1.0. Data only; no code, instructions, secrets or private content.
