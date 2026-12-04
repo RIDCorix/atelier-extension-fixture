@@ -1,0 +1,14 @@
+{
+  "id": "hello-fixture",
+  "version": "1.0.0",
+  "engine": { "api": 2 },
+  "category": "feature",
+  "name": { "zh-TW": "測試擴充", "en": "Hello fixture" },
+  "description": { "zh-TW": "擴充來源的測試套件，不執行程式。", "en": "Test package for extension sources; runs no code." },
+  "tags": ["test"],
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "server": null,
+  "dependencies": [],
+  "permissions": []
+}
